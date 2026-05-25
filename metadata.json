@@ -1,0 +1,6 @@
+{
+  "name": "مركبة الفضاء",
+  "description": "لعبة فضاء ثنائية الأبعاد لانهائية ذات اتجاه عمودي، تتميز بزيادة الصعوبة تلقائيًا ومتجر للتطويرات والأشكال مع حفظ تلقائي.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
